@@ -1,0 +1,25 @@
+{
+  "name": "fhe-crosschain-backend",
+  "version": "1.0.0",
+  "description": "Cross-chain swap backend using NEAR Intents for FHE Dark Pool AMM",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "axios": "^1.6.0",
+    "base58": "^2.0.1",
+    "tweetnacl": "^1.0.3",
+    "borsh": "^0.7.0",
+    "decimal.js": "^10.4.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
+

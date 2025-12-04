@@ -1,0 +1,34 @@
+{
+  "name": "newzor",
+  "version": "1.0.0",
+  "description": "**Foundry is a blazing fast, portable and modular toolkit for Ethereum application development written in Rust.**",
+  "main": "index.js",
+  "directories": {
+    "lib": "lib",
+    "test": "test"
+  },
+  "scripts": {
+    "build": "forge build",
+    "deploy": "forge script script/DeploySimple.s.sol --rpc-url http://localhost:8545 --private-key $PRIVATE_KEY --broadcast",
+    "node": "anvil",
+    "dev": "cd frontend && npm run dev"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@fhenixprotocol/cofhe-mock-contracts": "github:FhenixProtocol/cofhe-mock-contracts#v0.3.1",
+    "@nomicfoundation/hardhat-chai-matchers": "^2.1.0",
+    "@nomicfoundation/hardhat-ethers": "^4.0.3",
+    "@nomicfoundation/hardhat-foundry": "^1.2.0",
+    "@nomicfoundation/hardhat-toolbox": "^6.1.0",
+    "chai": "^6.2.1",
+    "cofhe-hardhat-plugin": "github:FhenixProtocol/cofhe-hardhat-plugin#v0.3.1",
+    "ethers": "^6.16.0",
+    "hardhat": "^3.0.17"
+  },
+  "dependencies": {
+    "cofhejs": "^0.3.1"
+  },
+  "type": "module"
+}

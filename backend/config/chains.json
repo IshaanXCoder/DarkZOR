@@ -1,0 +1,80 @@
+[
+  {
+    "name": "NEAR Testnet",
+    "chainId": "near-testnet",
+    "rpcUrl": "https://rpc.testnet.near.org",
+    "explorerUrl": "https://testnet.nearblocks.io",
+    "nativeCurrency": {
+      "name": "NEAR",
+      "symbol": "NEAR",
+      "decimals": 24
+    }
+  },
+  {
+    "name": "Ethereum Sepolia",
+    "chainId": "eth-sepolia",
+    "rpcUrl": "https://sepolia.infura.io/v3/YOUR_INFURA_KEY",
+    "explorerUrl": "https://sepolia.etherscan.io",
+    "nativeCurrency": {
+      "name": "Ethereum",
+      "symbol": "ETH",
+      "decimals": 18
+    }
+  },
+  {
+    "name": "Arbitrum Sepolia",
+    "chainId": "arb-sepolia",
+    "rpcUrl": "https://sepolia-rollup.arbitrum.io/rpc",
+    "explorerUrl": "https://sepolia.arbiscan.io",
+    "nativeCurrency": {
+      "name": "Ethereum",
+      "symbol": "ETH",
+      "decimals": 18
+    }
+  },
+  {
+    "name": "Base Sepolia",
+    "chainId": "base-sepolia",
+    "rpcUrl": "https://sepolia.base.org",
+    "explorerUrl": "https://sepolia.basescan.org",
+    "nativeCurrency": {
+      "name": "Ethereum",
+      "symbol": "ETH",
+      "decimals": 18
+    }
+  },
+  {
+    "name": "Bitcoin Testnet",
+    "chainId": "btc-testnet",
+    "rpcUrl": "https://blockstream.info/testnet/api",
+    "explorerUrl": "https://blockstream.info/testnet",
+    "nativeCurrency": {
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "decimals": 8
+    }
+  },
+  {
+    "name": "Solana Devnet",
+    "chainId": "sol-devnet",
+    "rpcUrl": "https://api.devnet.solana.com",
+    "explorerUrl": "https://explorer.solana.com/?cluster=devnet",
+    "nativeCurrency": {
+      "name": "Solana",
+      "symbol": "SOL",
+      "decimals": 9
+    }
+  },
+  {
+    "name": "Zcash Testnet",
+    "chainId": "zec-testnet",
+    "rpcUrl": "https://testnet.lightwalletd.com:9067",
+    "explorerUrl": "https://explorer.testnet.z.cash",
+    "nativeCurrency": {
+      "name": "Zcash",
+      "symbol": "ZEC",
+      "decimals": 8
+    }
+  }
+]
+
